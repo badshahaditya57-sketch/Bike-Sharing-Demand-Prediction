@@ -1,0 +1,4 @@
+Feature set,MAE,MSE,RMSE,R2
+12 required inputs,201.46,84517.21,290.72,0.7753
++ Weekend flag,179.63,67166.49,259.16,0.8214
++ Weekend flag + Day of week,178.06,70215.96,264.98,0.8133
