@@ -1,8 +1,0 @@
-Rank,Model,Version,MAE,MSE,RMSE,R2
-1,Extra Trees,Tuned,199.51,84565.7,290.8,0.7752
-2,Extra Trees,Baseline,199.94,84608.53,290.88,0.7751
-3,Linear Regression,Baseline,234.05,107350.84,327.64,0.7146
-4,Random Forest,Tuned,254.73,133839.45,365.84,0.6442
-5,Random Forest,Baseline,257.76,135241.3,367.75,0.6405
-6,Gradient Boosting,Tuned,264.82,142651.74,377.69,0.6208
-7,Gradient Boosting,Baseline,274.43,154220.19,392.71,0.59
