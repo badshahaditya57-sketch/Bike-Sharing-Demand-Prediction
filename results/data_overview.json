@@ -1,0 +1,51 @@
+{
+  "rows": 8760,
+  "columns_in_csv": 14,
+  "date_start": "2017-12-01",
+  "date_end": "2018-11-30",
+  "missing_values": 0,
+  "duplicate_rows": 0,
+  "target_mean": 704.6,
+  "target_median": 504.5,
+  "target_max": 3556,
+  "target_skewness": 1.15,
+  "zero_rental_hours": 295,
+  "outliers_iqr": {
+    "Rented_Bike_Count": {
+      "count": 158,
+      "percent": 1.8
+    },
+    "Temperature": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "Humidity": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "Wind_Speed": {
+      "count": 161,
+      "percent": 1.84
+    },
+    "Visibility": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "Dew_Point": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "Solar_Radiation": {
+      "count": 641,
+      "percent": 7.32
+    },
+    "Rainfall": {
+      "count": 528,
+      "percent": 6.03
+    },
+    "Snowfall": {
+      "count": 443,
+      "percent": 5.06
+    }
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "key": "distribution",
+    "title": "1. Bike Rental Distribution",
+    "file": "distribution.png",
+    "observation": "The distribution is right-skewed (skewness 1.15): the mean (705) is above the median (504), and a few busy hours reach 3,556. 295 hours have zero rentals (see chart 7). The box plot flags 158 high values by the IQR rule (1.8%), but they are genuine rush-hour peaks, so they were kept."
+  },
+  {
+    "key": "hour",
+    "title": "2. Bike Rentals by Hour",
+    "file": "hour.png",
+    "observation": "Demand shows a clear commuting pattern: a morning peak at 8:00 (about 1016 bikes) and the highest peak at 18:00 (about 1503 bikes). The quietest hour is 4:00 (about 133 bikes). Hour is therefore one of the strongest predictors, and its relationship with demand is not a straight line."
+  },
+  {
+    "key": "season",
+    "title": "3. Bike Rentals by Season",
+    "file": "season.png",
+    "observation": "Summer is the busiest season (average 1034 bikes/hour) and Winter the quietest (226), i.e. 4.6x more demand in Summer. Spring (730) and Autumn (820) sit in between."
+  },
+  {
+    "key": "temperature",
+    "title": "4. Bike Rentals by Temperature",
+    "file": "temperature.png",
+    "observation": "Rentals rise with temperature (correlation 0.54). Average demand is only 200 bikes/hour at or below 0 C, but about 1273 in the 25.0 to 27.5 C band. Above 30 C demand is lower again (1112 vs 1224 for 25-30 C), so the relationship is not a straight line."
+  },
+  {
+    "key": "humidity",
+    "title": "5. Bike Rentals by Humidity",
+    "file": "humidity.png",
+    "observation": "Humidity has a weak negative correlation with demand (-0.20). Among bins with at least 100 hours, demand peaks at 45-50% humidity (about 887 bikes) and falls to 346 above 80% humidity. Rain is far more common in those humid hours (31% of them vs 0.9% of the others), which helps explain the drop."
+  },
+  {
+    "key": "holiday",
+    "title": "6. Holiday vs Non-Holiday",
+    "file": "holiday.png",
+    "observation": "On holidays the average is 500 bikes/hour versus 715 on normal days, about 30% lower. This suggests many rentals are commuting trips. Holidays are only 432 of 8,760 hours, so treat this pattern with some caution."
+  },
+  {
+    "key": "functioning",
+    "title": "7. Functioning vs Non-Functioning Days",
+    "file": "functioning.png",
+    "observation": "On non-functioning days (295 hours) the system rented 0 bikes - it is effectively closed. On functioning days the average is 729. This is a very strong rule that tree-based models can learn easily; these rows were kept because they are valid observations."
+  },
+  {
+    "key": "correlation",
+    "title": "8. Correlation Heatmap",
+    "file": "correlation.png",
+    "observation": "Strongest positive correlations with demand: Temperature (0.54), Hour (0.41), Dew_Point (0.38). Strongest negative: Humidity (-0.20). Hour's correlation understates its importance because demand vs hour is a curve with two peaks, not a straight line. Temperature and Dew_Point are highly correlated with each other (0.91) - multicollinearity that matters for Linear Regression but much less for tree models."
+  },
+  {
+    "key": "monthly",
+    "title": "9. Monthly Rental Trend",
+    "file": "monthly.png",
+    "observation": "Demand is lowest in January 2018 (about 202 bikes/hour) and highest in June 2018 (about 1246). It rises steadily from March, stays high through summer and early autumn, and falls to its lowest levels in the winter months - a strong seasonal cycle. The data covers only one year, so the model cannot learn year-to-year growth."
+  },
+  {
+    "key": "weekday_weekend",
+    "title": "10. Weekday vs Weekend Demand",
+    "file": "weekday_weekend.png",
+    "observation": "Weekdays average 719 bikes/hour and weekends 667. Weekdays have a sharp morning rush (8:00 = 1256) and an evening peak at 18:00 (1658). Weekends have almost no morning rush (8:00 = 413); demand builds gradually to a lower peak at 17:00 (1139)."
+  }
+]
